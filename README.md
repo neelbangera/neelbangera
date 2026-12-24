@@ -2,7 +2,7 @@
 
 # Neel Bangera
 
-I'm a CS student at Michigan and I like building cool stuff.
+I'm a CS student at Michigan. I train computer vision models that track bees and wasps for a research lab, and I build apps on the side.
 
 <br>
 
